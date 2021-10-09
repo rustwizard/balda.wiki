@@ -12,6 +12,6 @@
 # Client-Server API. 
 
 * Server arch is amd64, so byte order is little-endian.
-* Requests, Responses and Events serialized to msgpack and sends via tcp-connection.
+* Requests, Responses and Events serialized to JSON and sends via HTTP.
 
 [Additional Data Types](https://github.com/rustwizard/balda/wiki/Additional-Data-Types)
