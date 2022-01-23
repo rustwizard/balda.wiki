@@ -14,4 +14,4 @@
 * Server arch is amd64, so byte order is little-endian.
 * Requests, Responses and Events serialized to JSON and sends via HTTP.
 
-[Additional Data Types](https://github.com/rustwizard/balda/wiki/Additional-Data-Types)
+[REST API Swagger spec](https://github.com/rustwizard/balda/blob/master/api/swagger/http-api.yaml)
